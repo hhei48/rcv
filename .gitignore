@@ -21,5 +21,6 @@
 *.run.xml
 *.bak*
 
+main.pdf
 # direnv
 .direnv/
